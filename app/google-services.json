@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447700304785",
+    "project_id": "mytasksapp-df666",
+    "storage_bucket": "mytasksapp-df666.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447700304785:android:17635b02492c8e330cd030",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq6TDo7Qy8slgrYLI9dxL-8x0uB5ov2pY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
